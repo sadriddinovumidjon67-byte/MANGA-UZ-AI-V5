@@ -96,7 +96,7 @@ def prepare_image(image_bytes: bytes) -> ImageData:
 
 def decode_base64_image(encoded: str) -> bytes:
     """
-    Base64 ma'lumotni rasm baytlariga qaytaradi.
+    Base64 ma'lumotni haqiqiy rasm baytlariga qaytaradi.
     """
 
     if not encoded:
@@ -105,10 +105,22 @@ def decode_base64_image(encoded: str) -> bytes:
         )
 
     try:
-        return base64.b64decode(
+        image_bytes = base64.b64decode(
             encoded,
             validate=True,
         )
+
+        if not image_bytes:
+            raise ImageProcessingError(
+                "Qaytarilgan rasm bo'sh."
+            )
+
+        prepare_image(image_bytes)
+
+        return image_bytes
+
+    except ImageProcessingError:
+        raise
 
     except (ValueError, TypeError) as error:
         raise ImageProcessingError(
