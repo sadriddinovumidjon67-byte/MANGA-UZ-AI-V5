@@ -87,16 +87,4 @@ async def home():
 @app.get("/health")
 async def health():
     return {
-        "status": "healthy"
-    }
-
-
-# SERVER
-if __name__ == "__main__":
-    port = int(os.getenv("PORT", "10000"))
-
-    uvicorn.run(
-        "main:app",
-        host="0.0.0.0",
-        port=port
-    )
+        "
