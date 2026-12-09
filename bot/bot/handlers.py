@@ -151,7 +151,7 @@ async def photo_handler(message: Message):
         await status.edit_text("🌐 Rasm AI orqali tarjima qilinmoqda...")
 
         result = await api.translate(
-            image_base64=image_data.base64,
+            image_base64=image_data.base64_data,
             target_lang=DEFAULT_LANGUAGE,
             mime_type=image_data.mime_type,
             return_regions=True,
