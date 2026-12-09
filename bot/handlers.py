@@ -273,4 +273,8 @@ async def unknown_handler(message: Message):
         "📸 Tarjima uchun manga rasmini yuboring "
         "yoki quyidagi menyudan foydalaning.",
         reply_markup=main_keyboard(),
+
+        from bot.pdf_handler import router as pdf_router
+
+router.include_router(pdf_router)
     )
