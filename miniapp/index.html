@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <meta name="theme-color" content="#101116">
+
+    <title>MANGA UZ AI</title>
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="brand">
+                <div class="brand-logo">M</div>
+
+                <div>
+                    <h1>MANGA UZ</h1>
+                    <span>AI READER</span>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <button class="icon-button" id="themeButton">
+                    ☀️
+                </button>
+
+                <button class="icon-button" id="profileButton">
+                    👤
+                </button>
+            </div>
+
+        </header>
+
+
+        <!-- SEARCH -->
+        <section class="search-section">
+
+            <div class="search-box">
+                <span>🔍</span>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Manga yoki manhwa qidirish..."
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- FILTERS -->
+        <section class="filter-section">
+
+            <button class="filter active" data-filter="all">
+                Barchasi
+            </button>
+
+            <button class="filter" data-filter="manga">
+                Manga
+            </button>
+
+            <button class="filter" data-filter="manhwa">
+                Manhwa
+            </button>
+
+            <button class="filter" data-filter="novel">
+                Novel
+            </button>
+
+        </section>
+
+
+        <!-- FEATURED -->
+        <section class="section">
+
+            <div class="section-heading">
+                <h2>⭐ Tavsiya etiladi</h2>
+            </div>
+
+            <div class="featured-card">
+
+                <div class="featured-cover">
+                    <div class="cover-placeholder">
+                        📖
+                    </div>
+                    <span class="type-badge">MANHWA</span>
+                </div>
+
+                <div class="featured-info">
+
+                    <div class="rating">⭐ 9.8</div>
+
+                    <h2>Featured Work</h2>
+
+                    <p>
+                        Bu yerda admin tomonidan tanlangan
+                        manga yoki manhwa haqida qisqacha
+                        ma'lumot ko'rsatiladi.
+                    </p>
+
+                    <button class="primary-button" id="featuredRead">
+                        O‘qish →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRENDING -->
+        <section class="section">
+
+            <div class="section-heading">
+                <h2>🔥 Mashhurlar</h2>
+
+                <button class="text-button" id="showAll">
+                    Barchasi
+                </button>
+            </div>
+
+            <div class="work-grid" id="workGrid">
+
+                <div class="empty-state">
+                    <div>📚</div>
+                    <p>Hozircha asarlar yo‘q.</p>
+                    <span>Yangi asarlar tez orada qo‘shiladi.</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM NAVIGATION -->
+        <nav class="bottom-nav">
+
+            <button class="nav-item active" data-page="home">
+                <span>⌂</span>
+                <small>Bosh sahifa</small>
+            </button>
+
+            <button class="nav-item" data-page="search">
+                <span>⌕</span>
+                <small>Qidiruv</small>
+            </button>
+
+            <button class="nav-item" data-page="library">
+                <span>▤</span>
+                <small>Kutubxona</small>
+            </button>
+
+            <button class="nav-item" data-page="profile">
+                <span>♙</span>
+                <small>Profil</small>
+            </button>
+
+        </nav>
+
+    </div>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
