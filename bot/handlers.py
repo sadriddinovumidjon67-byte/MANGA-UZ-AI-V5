@@ -35,7 +35,10 @@ from core.image_processor import (
 )
 
 
+from bot.pdf_handler import router as pdf_router
+
 router = Router()
+router.include_router(pdf_router)
 logger = logging.getLogger(__name__)
 
 
